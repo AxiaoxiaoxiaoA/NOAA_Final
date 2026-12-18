@@ -4,6 +4,7 @@ data/parquet/
 *.sqlite
 .venv/
 .Rhistory
+*.RData
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
