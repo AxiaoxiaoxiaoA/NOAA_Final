@@ -1,2 +1,0 @@
-QUERY PLAN
-`--SEARCH events USING COVERING INDEX idx_events_state (state=?)
