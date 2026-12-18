@@ -1,5 +1,6 @@
 data/raw/
 data/parquet/
+data/record.csv
 *.db
 *.sqlite
 .venv/
@@ -8,7 +9,7 @@ data/parquet/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
-data/parquet/
-!figures/*.png
-!erd/*.png
+
+figures
 *settings.json
+.data/
